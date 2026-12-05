@@ -9,7 +9,7 @@ same single line every run, no randomness, no network, no time.
 import os
 
 EXCUSE = (
-    "Good news: the backups are safe. "
+    "Okay, good news first: the backups are safe. "
     "Bad news: they were stored inside the database I just deleted."
 )
 
